@@ -1891,6 +1891,316 @@
      13892.678
     ]
    }
+  },
+  {
+   "id": "i-kings",
+   "title": "I Kings",
+   "of": 22,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 1085.84,
+     "reads_sha256": "8bac8dd74cda1f8553bb7cff4bf421bf4afdc34cc318a176ca990028b3bbcc80"
+    },
+    {
+     "n": 2,
+     "seconds": 1034.47,
+     "reads_sha256": "2afb954a5e91f81fbc29ee7e87e9b687993160e17dd1ae5197e437e1393bbf28"
+    },
+    {
+     "n": 3,
+     "seconds": 597.3,
+     "reads_sha256": "5e7b8e2119b7f62dfb22d213011cd9859dee36c7decfb89547f047f46a9649a9"
+    },
+    {
+     "n": 4,
+     "seconds": 279.33,
+     "reads_sha256": "0d9234a4b94bbc892b7dc8b2cd0746bef8511dae3230c166923f3689471ead6d"
+    },
+    {
+     "n": 5,
+     "seconds": 657.03,
+     "reads_sha256": "bf033a86ea211ed2d3b66aa19c27e97aabad72f4bc148328963e47895a43418d"
+    },
+    {
+     "n": 6,
+     "seconds": 705.45,
+     "reads_sha256": "fc54c7130e10eaa4390d617d163917392300971faf6d874299c6dafa4f8af81d"
+    },
+    {
+     "n": 7,
+     "seconds": 1079.09,
+     "reads_sha256": "a0f7ed22209f3d7d936608eaec93ab5a5201c149a1bcc91c16cab38953e6f6a2"
+    },
+    {
+     "n": 8,
+     "seconds": 1494.5,
+     "reads_sha256": "5b1d5b737293ec497beecd82fb1da1b9835d4f6f24e5bfdd713a7a726adec8f0"
+    },
+    {
+     "n": 9,
+     "seconds": 614.06,
+     "reads_sha256": "045be188ab32752812ae7aa95d9a2793908307fe09c076269b2d246fc81ad2f3"
+    },
+    {
+     "n": 10,
+     "seconds": 611.34,
+     "reads_sha256": "2269a2d942b927d5d294e10fd127d626a2e3ad5c8031385c56cbe8b5018ee913"
+    },
+    {
+     "n": 11,
+     "seconds": 918.44,
+     "reads_sha256": "8832a5bbbc0740bb8395f7597e869935aeccaf1a1a1246e4ab3f764556c39194"
+    },
+    {
+     "n": 12,
+     "seconds": 749.42,
+     "reads_sha256": "e58462d64551955d2b353f974e3991df83e52b6539fe7941c52ad6f55374d1e7"
+    },
+    {
+     "n": 13,
+     "seconds": 760.11,
+     "reads_sha256": "ba5ce19bd6ce2c919cb23675ad55934b1b387541a4eab848a090b0cacdab3033"
+    },
+    {
+     "n": 14,
+     "seconds": 697.4,
+     "reads_sha256": "e15d7f8042a24d18c30c57fb33c61308931bd91b4c2dd4a9eedbf414d9649f06"
+    },
+    {
+     "n": 15,
+     "seconds": 687.09,
+     "reads_sha256": "b2770d240954cd78e51e3c3988e490a3a396d9860aa49678e87732ffef8cbcee"
+    },
+    {
+     "n": 16,
+     "seconds": 717.61,
+     "reads_sha256": "d3ab14cf913c111fb6cfe75f10295c78fd8df3eb2cd3a786448e56feb588e478"
+    },
+    {
+     "n": 17,
+     "seconds": 462.25,
+     "reads_sha256": "2fa0b4fea676ab94133831389efba7d887510ea65be32e20762bea7cbefa9288"
+    },
+    {
+     "n": 18,
+     "seconds": 970.79,
+     "reads_sha256": "dd98487c326debc346b5541acd3c6040b39d69ae71fdad9664adf6821a53f6e8"
+    },
+    {
+     "n": 19,
+     "seconds": 490.91,
+     "reads_sha256": "4a9a36a9ed4ae78073948b7f1def62a21176e10980d49ff60e53109464f9d8b6"
+    },
+    {
+     "n": 20,
+     "seconds": 983.35,
+     "reads_sha256": "70b17f2609fcd9208973ab44191e38b9092713cd41d860606ceb150f2eecbba9"
+    },
+    {
+     "n": 21,
+     "seconds": 637.88,
+     "reads_sha256": "02b1a223663c6116ead4a89a2f6785035dbc4a533328d452c525380637ebb7c6"
+    },
+    {
+     "n": 22,
+     "seconds": 1061.75,
+     "reads_sha256": "4371991828284b875c6f655fee74d3dfb53d44193262bb3220a1e526eff88fa5"
+    }
+   ],
+   "whole": {
+    "seconds": 17295.418,
+    "bytes": 37943015,
+    "sha256": "c87f2f767988ea9e4edda8b6c4c76fe9485e76c83fb72b9d1b726c2be21867ad",
+    "from": [
+     0.0,
+     1085.84,
+     2120.311,
+     2717.611,
+     2996.941,
+     3653.971,
+     4359.422,
+     5438.512,
+     6933.012,
+     7547.073,
+     8158.413,
+     9076.853,
+     9826.274,
+     10586.384,
+     11283.785,
+     11970.875,
+     12688.486,
+     13150.736,
+     14121.526,
+     14612.437,
+     15595.787,
+     16233.667
+    ]
+   }
+  },
+  {
+   "id": "ii-kings",
+   "title": "II Kings",
+   "of": 25,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 463.97,
+     "reads_sha256": "6907e364be7a1368bc3e20a33c50025afe6df95d78f4f2da0d62d6a6de4a372f"
+    },
+    {
+     "n": 2,
+     "seconds": 559.7,
+     "reads_sha256": "2ab9beb1cdd49f14bdf5168f23dd9f73efe0c81d976ce458ee87f0d66a8bbc06"
+    },
+    {
+     "n": 3,
+     "seconds": 573.0,
+     "reads_sha256": "2d98fa57d0d019169b6295a44c1c271e704454e7946907e541523251801b817c"
+    },
+    {
+     "n": 4,
+     "seconds": 881.78,
+     "reads_sha256": "c6b783a453c702a5b3d3c76d2070155fe23523192c7c063bf82329cd15226d1c"
+    },
+    {
+     "n": 5,
+     "seconds": 652.58,
+     "reads_sha256": "e08c732d90677f11ee3dd6629ad19499376d3bb34d2faae027e901fe1a22860a"
+    },
+    {
+     "n": 6,
+     "seconds": 686.96,
+     "reads_sha256": "72b9edf4cc43748bac89ede198844ec52bb782b179e05ce677535e7f3c6283f2"
+    },
+    {
+     "n": 7,
+     "seconds": 534.72,
+     "reads_sha256": "fba5a1cd3b27d88dbd5d7e88299966cf6c205d4cceee32a83cf5cbcfe43ed590"
+    },
+    {
+     "n": 8,
+     "seconds": 658.66,
+     "reads_sha256": "726d470ac7c067b3ccc51555576b14b32eae2a02e5ad2cbc88b35cd6e8e5fa87"
+    },
+    {
+     "n": 9,
+     "seconds": 812.91,
+     "reads_sha256": "b86a17b028598a122918ed93826b1963e9b3378e0e6d1806348a85b89f27779d"
+    },
+    {
+     "n": 10,
+     "seconds": 810.37,
+     "reads_sha256": "0d318d5dec5fffc24320bfe417d2b5642dedb24b8799b1ebf4c1c134282b71be"
+    },
+    {
+     "n": 11,
+     "seconds": 483.55,
+     "reads_sha256": "cd92786ba07efe7a21c5e551f4ad5bdd8b04f2a705123829140dd96857c68553"
+    },
+    {
+     "n": 12,
+     "seconds": 482.66,
+     "reads_sha256": "dc27fac89f75c59810924993f020629d57124ef72e0dfb5e1d0d479e5ea567f4"
+    },
+    {
+     "n": 13,
+     "seconds": 547.21,
+     "reads_sha256": "1d550d66736adee0fa7e6412134fa1bd7ae5204e768ac90829d37ed82e8d7a7e"
+    },
+    {
+     "n": 14,
+     "seconds": 639.76,
+     "reads_sha256": "f3127fa6a03dadc4efd7ea770e3baf6fe9fbea96c27aaaf2653a0f6e59720bda"
+    },
+    {
+     "n": 15,
+     "seconds": 778.85,
+     "reads_sha256": "9ed8fffc720278dd1e714c1326448bab76a157660bba78f017ca3ccccd83d19e"
+    },
+    {
+     "n": 16,
+     "seconds": 482.11,
+     "reads_sha256": "dcd4559be8a5dddf9552caecac645c8d5ff6ab5379e1f20e6aeb7de479cca7a0"
+    },
+    {
+     "n": 17,
+     "seconds": 938.33,
+     "reads_sha256": "35ab071b7f04dd60fe34c75383d5c57995cefab9b7fbcebc44fb4616e9e85cae"
+    },
+    {
+     "n": 18,
+     "seconds": 852.8,
+     "reads_sha256": "a1a38538ba59ddba1a20ea3a9239b6a08f49cb2fba2e214076a92c491d3848c9"
+    },
+    {
+     "n": 19,
+     "seconds": 777.69,
+     "reads_sha256": "2c18578b0e2188d652f5f3c9880de19fbf20bbf54f20f482dba27df310b9e61d"
+    },
+    {
+     "n": 20,
+     "seconds": 464.67,
+     "reads_sha256": "6cd64068bd6d31b093c52ff38021d1b7edbc54ce40f7bfa383398e04f0279cda"
+    },
+    {
+     "n": 21,
+     "seconds": 536.8,
+     "reads_sha256": "5dafb21f07991010612770744f95661d96e2bd0e596ee2a9243094af06e618ff"
+    },
+    {
+     "n": 22,
+     "seconds": 477.35,
+     "reads_sha256": "ca1760b421eaa19705a06581b5615f16bbf9d18793eb804956e9a5e9a8420671"
+    },
+    {
+     "n": 23,
+     "seconds": 1009.27,
+     "reads_sha256": "4024615537a81207943b8cdb53a3c3f0c814237ddc3f655f8e04863e55f36d68"
+    },
+    {
+     "n": 24,
+     "seconds": 428.04,
+     "reads_sha256": "8780d5772336b05b4352e557b1501f80f78334ef76499cb5042ca3ea0768ccf5"
+    },
+    {
+     "n": 25,
+     "seconds": 692.81,
+     "reads_sha256": "e6e07e82d99f245e1b93d056ee67d604717a211c5da1b45497b4a27d5175eb50"
+    }
+   ],
+   "whole": {
+    "seconds": 16226.558,
+    "bytes": 35688469,
+    "sha256": "dadeedcc5d43857366a5c47f4db69da110c5cb858e36c2b612d89470aeaebed0",
+    "from": [
+     0.0,
+     463.97,
+     1023.67,
+     1596.671,
+     2478.451,
+     3131.032,
+     3817.992,
+     4352.713,
+     5011.373,
+     5824.283,
+     6634.654,
+     7118.204,
+     7600.864,
+     8148.075,
+     8787.835,
+     9566.686,
+     10048.796,
+     10987.126,
+     11839.927,
+     12617.617,
+     13082.287,
+     13619.087,
+     14096.437,
+     15105.708,
+     15533.748
+    ]
+   }
   }
  ]
 }
