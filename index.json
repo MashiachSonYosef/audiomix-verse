@@ -1733,6 +1733,164 @@
      17215.849
     ]
    }
+  },
+  {
+   "id": "ii-samuel",
+   "title": "II Samuel",
+   "of": 24,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 492.47,
+     "reads_sha256": "680ccef97c4903494013f7f2dd5c8bee86b05451a6deb97ece4ff8b90dfc480d"
+    },
+    {
+     "n": 2,
+     "seconds": 687.68,
+     "reads_sha256": "4f05876959f50b87aad6193089c35121ee8c38e0bfb02c6f6279a57bd7f49918"
+    },
+    {
+     "n": 3,
+     "seconds": 829.97,
+     "reads_sha256": "ba6aa575a0e24a77f9a30e58b03539763998123f830ffeab6c2bfbf8542ea01a"
+    },
+    {
+     "n": 4,
+     "seconds": 305.08,
+     "reads_sha256": "af20a05e725c78747f9baa54af33b70ec64cd1280b65f4e94a333fd7b528593c"
+    },
+    {
+     "n": 5,
+     "seconds": 478.15,
+     "reads_sha256": "9a3ddee8a6a1ecc9fefea7452461e1f59c5bab8cbc89c2c854d5c1e28e9e0e0a"
+    },
+    {
+     "n": 6,
+     "seconds": 488.26,
+     "reads_sha256": "e82250f37dcbe1807687dd60905d4d522de61823af4d2eb4475dcd126f60e615"
+    },
+    {
+     "n": 7,
+     "seconds": 598.35,
+     "reads_sha256": "85d3a97f5e40957ad0dd4005eb7e878c10bce831052b0b401acb7d570645e0f5"
+    },
+    {
+     "n": 8,
+     "seconds": 356.18,
+     "reads_sha256": "7e8bc25cacd4fca9953d81b3ae9a8f90dce4cd334a68335309c06f177d7b74dc"
+    },
+    {
+     "n": 9,
+     "seconds": 286.77,
+     "reads_sha256": "0b01e2532f01b37979d837638553b9330450d13626df7c04102cfc821a8ace18"
+    },
+    {
+     "n": 10,
+     "seconds": 427.66,
+     "reads_sha256": "ea8e44e58f148fb02dc879b2260bcfdf0d21a105f2bb88b026cdf58da0834286"
+    },
+    {
+     "n": 11,
+     "seconds": 574.25,
+     "reads_sha256": "a61f805dd4670eb81caa4c0382f88897494fc1af2a3e22beb9ebcbe40c980eb7"
+    },
+    {
+     "n": 12,
+     "seconds": 673.98,
+     "reads_sha256": "9195b877f041572cc45e1bda7c64d85b56327c664795f390e6612fdf9bc0481c"
+    },
+    {
+     "n": 13,
+     "seconds": 828.36,
+     "reads_sha256": "8dc23f170a2c91f53b19f02cb6a606f360fc9c1c6c9c947d4146341e30ace3c8"
+    },
+    {
+     "n": 14,
+     "seconds": 755.44,
+     "reads_sha256": "1d605ca16497337f0658f7e0d1fc93ae29f408d040ed3e457a8bf280092b4c8e"
+    },
+    {
+     "n": 15,
+     "seconds": 784.88,
+     "reads_sha256": "44ccd12efb4f1a2020a24ad3eef0f40e19b6c7bbd6249bf490c6be5dcd7f224e"
+    },
+    {
+     "n": 16,
+     "seconds": 501.47,
+     "reads_sha256": "1ea8aaebe31f96e0cf0d38b23495b06bc8a9544854f723feb0d4baadf695f3ee"
+    },
+    {
+     "n": 17,
+     "seconds": 684.57,
+     "reads_sha256": "cd6cf9472ddd2fb3de1bb7cd682e9bfeee8bad76a33303cd2e7a81fbda5a52dd"
+    },
+    {
+     "n": 18,
+     "seconds": 752.55,
+     "reads_sha256": "a6b66621202dd6d9727483f3173493345e265629151db14bfa924a38c5067d8f"
+    },
+    {
+     "n": 19,
+     "seconds": 1009.49,
+     "reads_sha256": "ca82ed1cf0274c5042bd8120a0bfcb5c16b50d48c467698a2786da1363a37b97"
+    },
+    {
+     "n": 20,
+     "seconds": 579.57,
+     "reads_sha256": "268ab9476433e2a5cbc987a8644b9509fa19df9413ca08ad57505d669aa5abc3"
+    },
+    {
+     "n": 21,
+     "seconds": 538.31,
+     "reads_sha256": "8fdd1d5631d16fd522df79b9059b5c656d0498afded1fbbb974015f87bbefe5d"
+    },
+    {
+     "n": 22,
+     "seconds": 632.43,
+     "reads_sha256": "60d84eb363f303a3b94cec5bfdd9e52d73ebeb4d19c0d0c15446febbfb1325a1"
+    },
+    {
+     "n": 23,
+     "seconds": 626.8,
+     "reads_sha256": "69ab87008b1cf540e26533f5cd0f00356b0de9edb79dd1d72dfb2bdfe6e3cba1"
+    },
+    {
+     "n": 24,
+     "seconds": 580.39,
+     "reads_sha256": "2d2b9193f93d2a52db38086585333b4154c4ae66dc61a789d55310396dcf23ac"
+    }
+   ],
+   "whole": {
+    "seconds": 14473.069,
+    "bytes": 31690950,
+    "sha256": "36523a06c1058195166834f0499f54ec878dc2826533627c462d65e228126fcb",
+    "from": [
+     0.0,
+     492.47,
+     1180.151,
+     2010.121,
+     2315.201,
+     2793.352,
+     3281.612,
+     3879.962,
+     4236.143,
+     4522.913,
+     4950.573,
+     5524.823,
+     6198.804,
+     7027.164,
+     7782.605,
+     8567.485,
+     9068.955,
+     9753.526,
+     10506.076,
+     11515.566,
+     12095.137,
+     12633.447,
+     13265.878,
+     13892.678
+    ]
+   }
   }
  ]
 }
