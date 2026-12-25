@@ -5541,6 +5541,172 @@
      8045.304
     ]
    }
+  },
+  {
+   "id": "ezra",
+   "title": "Ezra",
+   "of": 10,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 261.65,
+     "reads_sha256": "fbea16cef2470899b8ce90a36142a33ed7101db872f12d4b2fd2efa36e2b2d37"
+    },
+    {
+     "n": 2,
+     "seconds": 815.61,
+     "reads_sha256": "536b13b297ce9868db97df9d5bf27756f6d1fc67489d4a865aa80294eb714fae"
+    },
+    {
+     "n": 3,
+     "seconds": 367.45,
+     "reads_sha256": "0a3018129168e243464bbd88b6c3c9a875002a9bfb5bcf13cef86c5236a7058b"
+    },
+    {
+     "n": 4,
+     "seconds": 562.59,
+     "reads_sha256": "84903e085d29947f0ac9b2500d886c9b6e8bbdfff477a6b409e9debe6b39b25f"
+    },
+    {
+     "n": 5,
+     "seconds": 425.81,
+     "reads_sha256": "9adf0094699063da09498e3caf4ff92e51f4b643f9aaba7d3bea90ba2f3896df"
+    },
+    {
+     "n": 6,
+     "seconds": 547.05,
+     "reads_sha256": "bb953029cecd96f7ead1d1884a6a4f8be4e6ee47f60c758b4587599b796536e0"
+    },
+    {
+     "n": 7,
+     "seconds": 587.77,
+     "reads_sha256": "7b82b4badcd08a57d5adf6b6f24fb78370487d493f2d859d2db70a545b82c7bc"
+    },
+    {
+     "n": 8,
+     "seconds": 702.14,
+     "reads_sha256": "725e1df98c6d83e837f0ae0a6425b2a8c441f7a07537ed29d8e937a32556b28e"
+    },
+    {
+     "n": 9,
+     "seconds": 423.44,
+     "reads_sha256": "9470fd831612d54fe25e4b9ad3e522dae498b4f7f5f0869cf72203ce6514790d"
+    },
+    {
+     "n": 10,
+     "seconds": 703.64,
+     "reads_sha256": "bb0f3b3164f654bdb6e9ccd25e73c27a9c77d3e75ba6c0333bcacf2cf7f3e190"
+    }
+   ],
+   "whole": {
+    "seconds": 5397.153,
+    "bytes": 11799386,
+    "sha256": "769e551b651f26544f5f38c89582c8c8574fcefdd561bb3c06866f4c695ba970",
+    "from": [
+     0.0,
+     261.65,
+     1077.261,
+     1444.711,
+     2007.302,
+     2433.112,
+     2980.162,
+     3567.932,
+     4270.073,
+     4693.513
+    ]
+   }
+  },
+  {
+   "id": "nehemiah",
+   "title": "Nehemiah",
+   "of": 13,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 278.32,
+     "reads_sha256": "2797af87f38d25c9025c422ab39b190f032996dd97f075bac60dd8b28f51762b"
+    },
+    {
+     "n": 2,
+     "seconds": 484.75,
+     "reads_sha256": "d1a5de1d03735afc218642a1e012a144ace3d08eadad1955554815f811e00de7"
+    },
+    {
+     "n": 3,
+     "seconds": 775.82,
+     "reads_sha256": "c9ed4d6fcb5f7b12f9619bedc81b065f7bc24ce44f8dac3c14c86c862a45fdac"
+    },
+    {
+     "n": 4,
+     "seconds": 363.04,
+     "reads_sha256": "384e9d2edcbbea5e7fbb0a3367e1df444182687e7b4cacbc84c8b9b57920c6c2"
+    },
+    {
+     "n": 5,
+     "seconds": 438.61,
+     "reads_sha256": "693de536d6ba52a3c5dc154d1d7fd390d000834f80d6e4ff9a868202e39f6734"
+    },
+    {
+     "n": 6,
+     "seconds": 414.67,
+     "reads_sha256": "00a11ea6a16c7b698c634066b7a17935b1b47b275ef632d7438d242063c4e111"
+    },
+    {
+     "n": 7,
+     "seconds": 932.69,
+     "reads_sha256": "6b89ea6e40a1e4ced72c76619f1a2a27f701543205b20d2af4298c2d53e8cc65"
+    },
+    {
+     "n": 8,
+     "seconds": 485.32,
+     "reads_sha256": "2781924f599ff420ee1701be868b765e9d527c2737d46edf2b47e7f5cbf46b7d"
+    },
+    {
+     "n": 9,
+     "seconds": 937.38,
+     "reads_sha256": "4d5fe45bfabcfb79727f4ab141123cb32471d36c17ad30858eec9cb7f381e4aa"
+    },
+    {
+     "n": 10,
+     "seconds": 532.49,
+     "reads_sha256": "2033d73373a44252ca264d8977e7c206c922e23527dcb4fdc49016e0ab9bdf60"
+    },
+    {
+     "n": 11,
+     "seconds": 561.7,
+     "reads_sha256": "b73b3b4956815381adb92adf56597d347c4012358af477df2ac2d0f394505529"
+    },
+    {
+     "n": 12,
+     "seconds": 738.32,
+     "reads_sha256": "5d068525e7590c16bf01b84ea4a545feec8520bc867a32cf443f0841ad1b178f"
+    },
+    {
+     "n": 13,
+     "seconds": 677.4,
+     "reads_sha256": "b6fa52c7e9586c2d3df531aaf911a1f305a5fece3b060fa437e7c0ab5380301c"
+    }
+   ],
+   "whole": {
+    "seconds": 7620.515,
+    "bytes": 16651405,
+    "sha256": "e3bad1e05e63ef2a05acd3917ffc51712b467a5edb1b46468db4b28e60946c0d",
+    "from": [
+     0.0,
+     278.32,
+     763.07,
+     1538.891,
+     1901.931,
+     2340.541,
+     2755.212,
+     3687.903,
+     4173.223,
+     5110.603,
+     5643.094,
+     6204.794,
+     6943.114
+    ]
+   }
   }
  ]
 }
